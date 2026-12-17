@@ -17,7 +17,9 @@
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="css/style.css?v=20261214">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600&amp;display=swap&amp;text=%2C0123456789AEILNPSTWYabcehiklmnoprsux%E3%80%81%E3%80%82%E3%80%8C%E3%80%8D%E3%80%9C%E3%81%82%E3%81%84%E3%81%86%E3%81%8A%E3%81%8B%E3%81%8C%E3%81%8D%E3%81%8F%E3%81%93%E3%81%94%E3%81%95%E3%81%97%E3%81%99%E3%81%9A%E3%81%9B%E3%81%9D%E3%81%9F%E3%81%A0%E3%81%A3%E3%81%A4%E3%81%A5%E3%81%A6%E3%81%A7%E3%81%A8%E3%81%AA%E3%81%AB%E3%81%AD%E3%81%AE%E3%81%AF%E3%81%B0%E3%81%BD%E3%81%BE%E3%82%81%E3%82%82%E3%82%84%E3%82%88%E3%82%89%E3%82%8A%E3%82%8B%E3%82%8C%E3%82%8F%E3%82%92%E3%82%93%E3%82%A2%E3%82%A3%E3%82%A4%E3%82%AB%E3%82%AF%E3%82%B0%E3%82%B3%E3%82%B5%E3%82%B6%E3%82%B7%E3%82%B8%E3%82%BB%E3%82%BF%E3%83%81%E3%83%83%E3%83%87%E3%83%88%E3%83%89%E3%83%8A%E3%83%8B%E3%83%8D%E3%83%90%E3%83%92%E3%83%97%E3%83%9A%E3%83%9B%E3%83%A0%E3%83%A1%E3%83%A5%E3%83%A7%E3%83%A9%E3%83%AA%E3%83%AB%E3%83%AD%E3%83%B3%E3%83%BB%E3%83%BC%E4%B8%89%E4%B8%A1%E4%BB%8A%E4%BB%8B%E4%BB%B6%E4%BC%9D%E4%BD%95%E4%BD%9C%E4%BD%BF%E4%BE%9D%E4%BE%A1%E4%BF%AE%E5%83%8F%E5%85%A5%E5%85%AC%E5%86%86%E5%88%86%E5%88%87%E5%88%B6%E5%88%BA%E5%89%8D%E5%8A%9B%E5%90%88%E5%90%8D%E5%93%81%E5%95%86%E5%95%8F%E5%9B%B2%E5%A0%B4%E5%A4%A7%E5%A9%9A%E5%AE%89%E5%AE%9F%E5%AE%B9%E5%B0%82%E5%B1%85%E5%B1%8B%E5%B7%A5%E5%B8%8C%E5%B8%AB%E5%B8%AD%E5%B9%B4%E5%BA%97%E5%BC%8F%E5%BE%8B%E6%88%90%E6%88%BF%E6%89%8B%E6%8A%95%E6%8E%A1%E6%8E%A8%E6%95%B4%E6%96%99%E6%97%85%E6%97%A5%E6%98%8E%E6%9C%88%E6%9C%9B%E6%9C%AD%E6%9E%9A%E6%9E%9C%E6%A0%BC%E6%A1%88%E6%A7%8B%E6%AD%A3%E6%B0%97%E6%B2%BF%E6%B3%95%E6%B5%81%E6%B8%AC%E7%89%87%E7%90%86%E7%94%A8%E7%94%BB%E7%9A%AE%E7%9B%AE%E7%9B%B4%E7%9B%B8%E7%9C%8B%E7%A2%BA%E7%A7%91%E7%A8%BF%E7%A9%8D%E7%B4%8D%E7%B4%B9%E7%B5%90%E7%B8%BE%E7%BE%8E%E8%80%85%E8%86%9A%E8%87%AA%E8%A1%A8%E8%A6%8B%E8%A8%98%E8%AA%8D%E8%AA%9E%E8%AA%AC%E8%AB%87%E8%AD%B7%E8%B3%AA%E8%BB%BD%E9%80%B2%E9%85%92%E9%87%91%E9%96%80%E9%96%8B%E9%9B%B0%E9%9D%A2%E9%A0%BC%E9%A4%A8%EF%BC%88%EF%BC%89%EF%BC%9F" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="css/top.css?v=20261217">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -42,72 +44,140 @@
   </header>
 
   <main id="top">
-    <!-- ===== ヒーロー（山・湖・夕暮れ） ===== -->
+    <!-- ===== 夜の山（スクロールで朝になる） ===== -->
     <section class="hero">
-      <svg class="hero__scene" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#0b1730"/>
-            <stop offset="0.42" stop-color="#1d3a72"/>
-            <stop offset="0.66" stop-color="#5a6fb2"/>
-            <stop offset="0.8" stop-color="#e79a63"/>
-            <stop offset="1" stop-color="#f6c27e"/>
-          </linearGradient>
-          <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#2c4a86"/>
-            <stop offset="1" stop-color="#0b1730"/>
-          </linearGradient>
-        </defs>
-        <rect width="1440" height="440" fill="url(#sky)"/>
-        <circle class="hero__sun" cx="1110" cy="300" r="40" fill="#ffd9a0" opacity="0.95"/>
-        <path d="M0 420 L180 250 L300 340 L470 170 L640 330 L760 260 L900 380 L1040 230 L1200 360 L1320 280 L1440 360 L1440 440 L0 440Z" fill="#1a2f5c"/>
-        <path d="M0 440 L140 340 L260 400 L420 300 L560 410 L720 330 L880 420 L1010 350 L1160 430 L1300 360 L1440 420 L1440 440Z" fill="#12244a"/>
-        <rect y="440" width="1440" height="120" fill="url(#lake)"/>
-        <g class="hero__ripple" stroke="#9cc2ff" stroke-width="2" stroke-linecap="round" opacity="0.35">
-          <path d="M980 470h200M1020 492h120M1050 512h60M240 480h160M300 504h90"/>
-        </g>
-        <g class="hero__stars" fill="#ffffff">
-          <circle cx="160" cy="70" r="1.6"/><circle cx="420" cy="40" r="1.2"/><circle cx="690" cy="90" r="1.4"/><circle cx="920" cy="50" r="1.2"/><circle cx="1260" cy="80" r="1.6"/><circle cx="1360" cy="150" r="1.1"/><circle cx="560" cy="150" r="1"/><circle cx="80" cy="190" r="1.1"/>
-        </g>
-      </svg>
-
-      <div class="container hero__inner">
-        <p class="hero__label">チラシ・名刺・ホームページ制作</p>
-        <h1 class="hero__title">伝わるデザインを<br>ていねいに。</h1>
-        <p class="hero__lead">お店やサービスの「いいところ」が、<br class="sp-only">ひと目で伝わるデザインを作ります。<br>はじめてのご依頼でも、<br class="sp-only">いっしょに考えます。</p>
-        <div class="hero__buttons">
-          <a class="btn btn--line" href="https://lin.ee/WGGFmbW" target="_blank" rel="noopener"><svg class="btn__icon" aria-hidden="true"><use href="#i-line"/></svg>LINEで相談する</a>
-          <a class="btn btn--outline-light" href="#works">制作実績を見る</a>
+      <div class="hero__scene">
+        <div class="sky" aria-hidden="true"></div>
+        <div class="sky sky--dawn" aria-hidden="true"></div>
+        <svg class="stars" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g fill="#fff"><circle cx="1" cy="35" r="0.7" opacity="0.56"/><circle cx="37" cy="502" r="1.2" opacity="0.53"/><circle cx="489" cy="595" r="1.1" opacity="1.00"/><circle cx="1575" cy="348" r="0.6" opacity="0.86"/><circle cx="1086" cy="298" r="1.1" opacity="0.45"/><circle cx="234" cy="520" r="0.9" opacity="0.77"/><circle cx="248" cy="285" r="0.6" opacity="0.58"/><circle cx="51" cy="613" r="0.6" opacity="0.80"/><circle cx="334" cy="343" r="1.2" opacity="0.53"/><circle cx="1141" cy="86" r="0.8" opacity="0.44"/><circle cx="35" cy="344" r="1.2" opacity="0.36"/><circle cx="267" cy="301" r="1.2" opacity="0.43"/><circle cx="1598" cy="306" r="0.5" opacity="0.86"/><circle cx="494" cy="51" r="1.2" opacity="0.88"/><circle cx="739" cy="32" r="0.5" opacity="0.78"/><circle cx="1053" cy="492" r="1.3" opacity="0.72"/><circle cx="1554" cy="6" r="1.0" opacity="0.99"/><circle cx="1565" cy="360" r="1.1" opacity="0.73"/><circle cx="536" cy="151" r="1.4" opacity="0.85"/><circle cx="729" cy="499" r="1.2" opacity="0.55"/><circle cx="1187" cy="342" r="0.7" opacity="0.36"/><circle cx="1368" cy="219" r="1.3" opacity="0.91"/><circle cx="1533" cy="184" r="1.6" opacity="0.73"/><circle cx="45" cy="250" r="1.1" opacity="0.44"/><circle cx="1168" cy="451" r="1.3" opacity="0.99"/><circle cx="596" cy="4" r="0.6" opacity="0.83"/><circle cx="1338" cy="2" r="1.4" opacity="0.70"/><circle cx="244" cy="162" r="1.1" opacity="0.75"/><circle cx="1125" cy="294" r="0.6" opacity="0.89"/><circle cx="483" cy="161" r="0.5" opacity="0.38"/><circle cx="10" cy="41" r="0.8" opacity="0.94"/><circle cx="111" cy="344" r="0.7" opacity="0.66"/><circle cx="1486" cy="203" r="0.8" opacity="0.49"/><circle cx="921" cy="211" r="1.3" opacity="0.91"/><circle cx="768" cy="148" r="0.7" opacity="0.42"/><circle cx="701" cy="280" r="1.4" opacity="0.61"/><circle cx="1143" cy="219" r="1.5" opacity="0.67"/><circle cx="662" cy="314" r="1.3" opacity="0.35"/><circle cx="1127" cy="161" r="1.1" opacity="0.64"/><circle cx="1211" cy="42" r="1.5" opacity="0.89"/><circle cx="134" cy="365" r="1.6" opacity="0.77"/><circle cx="296" cy="190" r="1.4" opacity="0.96"/><circle cx="1530" cy="299" r="0.6" opacity="0.48"/><circle cx="156" cy="228" r="1.0" opacity="0.44"/><circle cx="777" cy="174" r="0.8" opacity="0.39"/><circle cx="1461" cy="475" r="0.8" opacity="0.83"/><circle cx="283" cy="285" r="0.9" opacity="0.99"/><circle cx="415" cy="108" r="0.8" opacity="0.97"/><circle cx="369" cy="579" r="0.7" opacity="0.74"/><circle cx="408" cy="392" r="1.4" opacity="0.68"/><circle cx="82" cy="15" r="0.5" opacity="0.67"/><circle cx="876" cy="103" r="0.9" opacity="0.75"/><circle cx="1543" cy="519" r="0.9" opacity="0.67"/><circle cx="1413" cy="61" r="1.5" opacity="0.42"/><circle cx="1049" cy="174" r="0.6" opacity="0.66"/><circle cx="359" cy="187" r="1.2" opacity="0.36"/><circle cx="1494" cy="338" r="1.0" opacity="0.69"/><circle cx="585" cy="290" r="1.2" opacity="0.70"/><circle cx="1414" cy="390" r="1.2" opacity="0.47"/><circle cx="954" cy="139" r="0.8" opacity="0.76"/><circle cx="1401" cy="501" r="1.6" opacity="0.42"/><circle cx="187" cy="108" r="1.5" opacity="0.89"/><circle cx="876" cy="208" r="0.6" opacity="0.39"/><circle cx="877" cy="0" r="1.1" opacity="0.46"/><circle cx="883" cy="174" r="1.4" opacity="0.61"/><circle cx="939" cy="462" r="0.8" opacity="0.54"/><circle cx="1325" cy="220" r="1.0" opacity="0.64"/><circle cx="387" cy="568" r="0.8" opacity="0.97"/><circle cx="30" cy="399" r="0.8" opacity="0.92"/><circle cx="1310" cy="147" r="1.1" opacity="0.82"/><circle cx="1497" cy="511" r="1.3" opacity="0.81"/><circle cx="1267" cy="31" r="1.1" opacity="0.78"/><circle cx="444" cy="317" r="1.4" opacity="0.44"/><circle cx="114" cy="455" r="1.6" opacity="0.89"/><circle cx="1431" cy="513" r="1.2" opacity="0.48"/><circle cx="977" cy="600" r="1.1" opacity="0.85"/><circle cx="553" cy="13" r="1.0" opacity="0.70"/><circle cx="1420" cy="7" r="1.3" opacity="0.68"/><circle cx="1042" cy="102" r="0.9" opacity="0.43"/><circle cx="23" cy="203" r="0.9" opacity="0.50"/><circle cx="994" cy="515" r="1.5" opacity="0.57"/><circle cx="673" cy="375" r="1.5" opacity="0.54"/><circle cx="1428" cy="54" r="1.5" opacity="0.68"/><circle cx="420" cy="177" r="1.2" opacity="0.91"/><circle cx="809" cy="4" r="1.0" opacity="0.71"/><circle cx="1164" cy="15" r="1.1" opacity="0.42"/><circle cx="799" cy="411" r="1.0" opacity="0.61"/><circle cx="1216" cy="205" r="1.4" opacity="0.95"/><circle cx="1506" cy="328" r="1.6" opacity="0.73"/><circle cx="956" cy="218" r="1.3" opacity="0.52"/></g></svg>
+        <div class="sun" aria-hidden="true"></div>
+        <svg class="ridge ridge--1" viewBox="0 0 1600 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 250.0L5 250.2L11 250.4L16 248.7L20 246.3L25 243.1L32 240.2L38 236.0L43 234.3L47 230.9L52 226.6L56 225.2L61 221.9L64 220.9L68 219.9L71 220.5L72 218.8L79 216.5L87 213.1L93 209.9L99 207.8L104 203.1L110 197.6L116 193.3L122 187.8L127 180.7L133 175.5L138 171.0L144 166.5L149 161.0L155 157.0L163 154.0L170 150.0L174 154.1L176 157.4L179 161.7L183 167.1L187 168.3L191 171.5L195 174.7L199 180.0L204 182.4L210 184.6L216 187.1L221 190.6L226 192.1L231 191.3L237 191.8L242 192.0L244 192.5L248 190.9L250 191.9L253 194.4L258 196.8L262 201.1L266 202.8L269 203.6L273 203.5L275 204.5L278 205.9L282 207.0L288 208.9L293 211.4L297 213.3L300 215.0L308 211.9L315 208.7L322 203.7L331 199.8L338 195.8L345 190.3L352 186.8L360 183.4L364 175.2L370 169.4L377 162.9L383 157.4L389 153.3L396 148.1L402 143.6L410 139.5L417 130.8L425 123.0L432 116.6L438 109.8L446 103.3L454 97.3L461 89.1L469 82.0L476 75.3L481 70.2L487 64.9L494 57.5L502 51.3L508 44.8L514 36.6L520 30.0L524 34.3L530 38.6L535 44.1L539 48.8L545 52.3L553 58.1L560 65.1L565 71.9L569 76.6L576 81.3L580 87.3L586 91.6L589 97.2L593 104.2L597 112.5L599 121.1L607 127.7L614 133.7L621 138.5L628 145.6L635 149.0L642 152.0L647 156.3L651 162.9L656 168.2L661 173.6L665 176.4L669 180.2L675 184.0L681 186.9L684 189.3L690 190.0L694 188.8L700 187.1L705 185.6L709 186.0L713 185.5L717 183.5L720 179.8L723 177.8L728 176.7L731 174.7L735 172.5L740 169.9L743 165.5L747 162.4L750 158.1L753 152.3L754 150.6L756 150.6L760 149.4L763 149.9L765 149.0L766 146.1L769 146.0L772 146.1L776 147.6L781 147.5L783 148.7L786 151.0L790 151.5L793 151.7L797 151.1L800 150.0L807 153.3L813 155.5L819 156.1L825 158.2L829 160.0L834 163.7L840 164.4L845 164.8L851 165.4L857 168.0L861 170.3L865 171.3L872 172.0L879 175.1L885 178.6L890 183.2L896 185.3L901 187.1L906 188.5L913 191.9L917 197.9L922 203.5L926 206.4L929 210.2L933 211.3L935 214.8L939 216.9L941 217.7L947 222.1L952 224.0L956 228.7L960 235.0L965 228.7L972 224.8L978 218.8L983 213.7L989 209.1L994 206.1L998 200.4L1004 195.2L1009 188.2L1017 179.7L1024 173.7L1031 169.0L1037 163.2L1042 159.4L1048 155.2L1053 150.8L1058 145.0L1063 140.4L1068 136.2L1074 132.5L1080 131.4L1087 130.2L1091 127.0L1096 123.1L1101 119.3L1108 114.6L1114 113.4L1121 110.3L1124 104.8L1129 100.6L1134 98.9L1140 95.0L1145 98.2L1151 99.2L1158 104.0L1164 106.5L1169 109.2L1173 111.2L1180 116.3L1187 120.8L1191 125.0L1193 129.1L1198 130.4L1202 133.2L1208 132.9L1214 133.7L1220 136.1L1225 138.1L1228 143.4L1233 148.3L1237 154.0L1241 159.4L1246 162.9L1251 164.9L1257 167.9L1261 171.0L1264 174.0L1267 179.5L1270 185.2L1274 190.0L1278 192.6L1282 197.2L1285 202.2L1290 205.0L1293 202.3L1297 200.0L1301 199.1L1305 196.2L1310 192.5L1314 189.5L1318 187.2L1321 185.6L1325 186.9L1328 187.2L1332 189.3L1334 188.9L1339 189.1L1343 188.9L1345 187.9L1349 185.5L1355 183.8L1360 180.5L1365 179.6L1370 177.1L1375 173.2L1381 169.8L1387 164.8L1392 160.8L1397 157.8L1403 154.9L1408 153.1L1413 153.8L1417 152.0L1421 151.8L1425 149.9L1430 150.0L1435 150.3L1441 152.5L1448 153.5L1454 154.0L1459 156.5L1464 159.6L1468 164.8L1475 167.9L1480 168.8L1486 167.4L1493 169.1L1497 170.9L1503 173.1L1511 173.9L1519 176.9L1525 178.3L1531 181.2L1537 185.2L1541 188.1L1545 193.1L1550 195.5L1555 200.0L1561 204.2L1566 209.4L1570 215.8L1576 220.6L1580 224.7L1582 229.2L1586 230.6L1591 233.7L1596 237.4L1600 240.0V400H0Z"/></svg>
+        <svg class="ridge ridge--2" viewBox="0 0 1600 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110.0L4 108.5L7 106.9L11 106.1L13 107.3L16 107.4L19 108.7L20 108.5L24 110.4L28 108.0L32 105.8L36 106.0L40 105.2L43 105.0L46 103.4L48 99.5L52 97.8L56 94.4L61 92.7L67 92.8L73 90.7L79 88.8L85 84.8L91 79.8L98 75.5L101 73.2L105 71.0L110 67.8L114 64.8L118 63.5L121 64.5L126 62.0L130 60.0L136 65.5L143 72.5L151 79.9L158 85.7L163 92.7L168 99.3L174 104.4L181 108.7L187 112.5L193 117.1L201 122.3L207 126.9L212 129.3L217 132.9L221 137.3L227 142.6L232 145.4L236 149.9L242 152.8L249 157.7L255 160.7L259 165.3L266 169.1L273 173.7L280 177.1L287 181.9L293 182.9L301 185.6L308 190.7L317 193.8L325 196.3L330 200.0L334 198.9L340 197.5L345 198.4L350 197.0L357 197.3L362 195.6L367 196.9L371 196.6L376 196.6L382 194.4L387 193.0L392 189.3L395 186.6L400 185.9L405 184.9L412 185.2L415 183.9L419 183.0L424 183.5L429 184.1L434 182.7L439 180.6L445 180.4L451 178.2L454 175.7L457 172.6L461 172.2L465 170.9L469 168.1L472 165.0L477 163.5L480 160.0L486 164.5L494 168.9L501 171.2L509 175.5L514 179.8L521 182.4L526 184.7L533 188.5L537 190.6L542 192.3L547 195.1L553 200.1L559 203.4L564 207.6L569 209.7L575 213.8L582 214.9L588 217.4L594 221.5L601 225.4L608 229.7L613 232.6L619 237.9L627 241.3L635 241.5L643 241.4L649 242.3L657 244.8L664 248.5L672 251.1L682 252.3L690 255.0L698 251.5L705 247.0L711 243.9L717 242.8L726 237.2L733 232.2L739 229.5L747 225.6L752 221.8L759 216.3L766 209.9L772 205.4L777 201.2L782 197.7L787 193.7L794 191.7L801 186.8L807 183.6L815 179.4L823 175.3L831 172.2L837 167.7L846 167.0L853 164.6L860 161.7L867 156.6L873 150.6L878 145.3L882 140.6L888 135.4L895 132.7L900 130.0L904 132.1L910 132.9L913 137.2L917 139.7L922 144.0L926 146.7L930 148.5L933 151.9L938 155.3L944 157.4L952 160.1L958 162.1L963 162.4L968 164.1L975 164.6L981 164.7L984 165.8L990 169.1L995 171.5L998 173.9L1003 178.3L1007 181.7L1012 183.4L1016 186.1L1018 187.1L1023 186.6L1028 186.5L1033 184.4L1036 185.5L1042 187.8L1046 189.3L1050 190.0L1055 183.9L1060 179.7L1067 177.2L1074 173.4L1081 168.1L1086 162.6L1092 156.4L1100 148.5L1105 144.9L1112 141.9L1118 136.6L1125 132.5L1132 130.7L1139 129.0L1145 126.2L1152 121.4L1160 115.3L1167 111.2L1174 109.0L1182 104.6L1189 100.9L1198 96.7L1205 92.9L1211 89.3L1218 81.3L1224 73.9L1230 67.2L1237 62.2L1242 56.4L1248 52.2L1255 45.5L1260 40.0L1265 41.9L1272 45.7L1280 47.0L1288 46.9L1295 50.2L1301 54.2L1306 55.6L1311 59.2L1317 60.9L1323 62.8L1330 67.3L1334 70.6L1339 75.9L1342 82.1L1348 84.8L1354 89.6L1360 93.0L1365 97.8L1371 99.0L1377 102.2L1380 106.6L1385 112.9L1391 116.7L1397 122.1L1401 127.5L1407 132.5L1412 137.4L1417 141.8L1424 149.8L1429 156.8L1434 164.1L1440 170.0L1445 168.7L1450 169.5L1456 167.3L1462 165.0L1467 164.7L1473 165.4L1477 164.2L1482 164.1L1488 162.6L1493 162.4L1499 158.8L1506 157.0L1512 155.8L1519 154.0L1524 153.4L1530 154.7L1532 151.9L1536 151.1L1540 150.0L1545 149.0L1549 145.4L1551 142.4L1556 139.8L1562 138.1L1568 134.2L1573 132.4L1579 130.9L1584 128.4L1588 126.3L1592 125.0L1596 121.5L1600 120.0V400H0Z"/></svg>
+        <div class="mist" aria-hidden="true"></div>
+        <svg class="ridge ridge--3" viewBox="0 0 1600 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200.0L7 198.9L15 198.4L23 195.6L30 193.6L35 189.0L39 186.1L45 183.7L52 181.0L56 178.8L61 175.6L67 171.4L74 166.6L79 163.7L83 162.4L87 159.2L89 157.4L95 156.3L102 153.8L108 152.1L114 152.0L120 150.9L126 150.0L134 149.1L142 146.6L149 141.9L159 137.3L167 133.6L175 129.7L183 127.0L192 126.3L202 123.2L210 120.0L217 122.5L222 125.7L228 126.9L234 129.4L238 130.8L243 132.0L249 132.2L255 131.0L261 132.0L269 133.8L277 135.9L285 137.2L295 139.3L302 140.0L308 143.2L316 145.1L321 147.1L325 148.6L330 152.0L336 154.9L341 156.7L348 158.5L355 159.1L362 159.7L367 163.3L371 167.9L375 172.9L380 177.7L385 181.7L391 184.2L396 186.7L400 190.0L406 185.1L413 180.3L418 175.3L423 169.6L432 164.4L439 161.0L446 158.7L451 155.8L457 152.7L465 147.7L472 144.9L477 142.9L485 139.6L492 136.3L502 133.2L511 129.9L517 124.1L524 119.6L532 115.1L539 110.0L543 106.1L549 102.6L557 99.0L564 97.1L571 94.2L577 90.1L583 86.9L588 84.2L595 81.0L605 77.7L613 73.4L620 70.0L628 75.4L636 81.3L642 87.3L650 94.8L659 101.0L668 106.5L678 109.5L687 114.3L693 118.7L701 123.0L706 125.0L712 128.4L719 131.3L726 134.3L732 139.4L739 143.5L747 149.8L755 154.4L761 158.3L770 163.3L775 165.8L781 170.3L788 174.5L796 179.8L804 185.4L811 189.1L819 191.9L825 195.4L833 200.2L841 203.9L850 206.1L860 210.0L868 208.1L875 205.6L883 204.5L890 205.0L896 202.1L900 200.3L908 196.4L915 193.7L922 190.0L929 188.0L938 184.1L945 182.1L954 180.3L961 176.8L968 172.6L974 168.2L979 166.9L985 167.2L990 165.8L995 164.0L1000 161.9L1005 161.3L1012 160.6L1018 160.6L1024 159.1L1028 156.9L1034 156.1L1040 157.1L1044 156.6L1050 155.0L1055 151.9L1060 150.0L1066 151.7L1071 153.5L1078 157.0L1086 158.8L1092 162.2L1096 165.9L1102 168.4L1110 170.4L1117 173.5L1122 177.2L1129 178.6L1135 181.7L1139 184.8L1142 187.1L1148 189.8L1152 192.4L1159 194.6L1164 196.8L1172 198.6L1179 199.5L1186 202.0L1195 205.6L1202 207.5L1210 210.9L1218 209.7L1226 209.9L1232 210.3L1238 212.3L1248 213.4L1256 214.5L1263 217.7L1270 220.0L1273 215.4L1278 211.3L1281 206.5L1283 202.8L1289 197.2L1295 191.6L1300 186.8L1304 180.3L1310 177.6L1316 174.3L1323 168.8L1327 165.0L1332 162.0L1338 157.7L1345 152.8L1352 149.9L1361 146.7L1370 144.8L1377 140.2L1384 136.5L1390 131.8L1398 127.9L1404 121.3L1410 115.3L1415 113.9L1422 111.1L1428 106.8L1435 104.4L1443 100.7L1448 98.3L1454 94.2L1460 90.0L1465 89.2L1470 89.6L1473 90.5L1477 90.1L1480 93.1L1484 95.7L1487 97.6L1491 97.8L1493 100.9L1496 102.0L1499 102.7L1503 103.0L1507 106.0L1512 107.4L1515 110.9L1520 112.6L1527 113.7L1534 114.9L1541 118.8L1546 121.0L1550 123.9L1556 124.9L1562 127.8L1568 131.2L1573 134.9L1577 137.6L1580 138.5L1582 140.6L1587 142.7L1591 144.3L1596 147.4L1600 150.0V400H0Z"/></svg>
+        <svg class="ridge ridge--4" viewBox="0 0 1600 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60.0L8 61.2L14 63.7L19 66.8L28 69.4L31 70.9L38 73.5L41 75.5L46 77.1L53 79.2L58 80.1L66 81.5L75 83.9L84 86.7L92 89.1L98 92.2L106 95.1L114 98.6L122 100.9L127 103.5L133 107.1L141 110.0L150 113.1L158 116.2L166 119.6L175 124.8L184 129.0L196 133.3L207 136.3L216 139.6L224 142.6L233 145.7L240 150.0L246 149.9L251 150.0L256 150.3L263 150.2L269 148.5L274 148.0L283 148.6L289 148.2L298 146.0L305 143.0L313 141.5L321 138.9L330 138.2L337 137.6L346 137.1L353 135.0L359 133.6L367 130.8L375 128.3L382 125.3L391 123.1L398 121.6L406 120.8L414 120.0L424 118.7L432 116.2L441 115.1L452 113.9L457 112.7L464 112.2L472 111.1L480 110.0L488 114.0L496 117.7L505 120.9L517 125.0L526 128.3L536 130.5L542 133.4L552 135.4L560 138.1L566 140.6L573 143.5L579 146.3L587 150.0L599 152.6L608 154.6L616 156.0L624 159.5L632 163.2L640 165.7L647 169.4L657 173.9L666 177.6L675 181.0L682 183.9L691 187.5L699 189.7L711 191.7L721 194.5L731 198.3L739 201.8L748 206.4L760 210.0L765 207.3L773 203.4L777 199.8L781 195.3L791 192.7L798 190.8L803 187.6L809 185.0L817 183.1L824 181.4L833 181.0L841 179.8L849 177.2L859 173.8L865 172.1L871 169.5L879 166.3L885 163.2L895 159.6L902 156.7L909 153.2L917 151.1L927 148.2L936 144.4L946 141.3L955 138.9L962 138.2L971 136.2L981 134.5L990 132.8L1000 131.8L1010 130.0L1018 132.7L1027 135.7L1036 138.1L1046 139.7L1055 142.9L1063 146.9L1070 149.4L1078 152.6L1087 154.2L1097 154.5L1105 155.4L1115 157.7L1122 159.7L1128 163.0L1137 165.4L1144 167.5L1154 170.0L1162 171.2L1173 175.0L1183 177.6L1192 178.3L1199 179.2L1205 180.8L1211 183.5L1223 185.2L1232 185.5L1241 185.5L1252 184.6L1266 185.5L1278 185.9L1289 188.3L1300 190.0L1308 187.9L1318 186.5L1325 183.6L1331 181.2L1340 178.4L1348 175.3L1358 172.5L1369 169.4L1373 166.0L1380 161.6L1389 158.4L1397 154.6L1405 152.1L1413 148.4L1424 145.9L1435 144.5L1447 138.6L1457 134.0L1468 129.5L1478 124.7L1489 121.2L1502 116.5L1514 113.3L1523 110.5L1531 107.1L1541 103.6L1552 100.9L1562 97.0L1570 93.9L1581 89.9L1591 85.7L1600 80.0V400H0Z"/></svg>
+        <div class="hero__copy">
+          <h1 class="hero__title"><span>伝わるデザインを</span><span>ていねいに。</span></h1>
+          <div class="hero__side">
+            <p class="hero__label">チラシ・名刺・ホームページ制作</p>
+            <p class="hero__lead">お店やサービスの「いいところ」が、<br>ひと目で伝わるデザインを作ります。<br>はじめてのご依頼でも、<br class="sp-only">いっしょに考えます。</p>
+            <div class="hero__buttons">
+              <a class="btn btn--line " href="https://lin.ee/WGGFmbW" target="_blank" rel="noopener"><svg class="btn__icon" aria-hidden="true"><use href="#i-line"/></svg>LINEで相談する</a>
+              <a class="btn btn--ghost" href="#works">制作実績を見る</a>
+            </div>
+            <p class="hero__note">ご相談・お見積りは無料です</p>
+          </div>
         </div>
-        <p class="hero__note">ご相談・お見積りは無料です</p>
+      </div>
+    </section>
+
+    <!-- ===== 制作実績 ===== -->
+    <section class="works-sec" id="works">
+      <svg class="ridge ridge--snow" viewBox="0 0 1600 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120.0L4 118.4L8 115.7L12 114.3L16 113.4L21 112.2L26 110.3L31 110.2L34 109.7L39 107.9L46 107.3L49 105.4L54 102.5L62 100.2L69 97.6L76 94.9L84 91.8L92 90.9L99 88.9L109 86.6L119 84.4L125 82.1L132 78.5L141 76.7L151 74.4L156 72.6L162 70.9L167 69.6L172 68.2L181 66.2L188 65.2L193 63.1L200 60.0L207 60.5L211 61.4L219 63.2L225 64.9L231 67.8L240 69.5L244 72.2L250 74.8L259 76.3L269 76.9L277 77.5L287 79.1L294 81.2L300 82.4L306 84.4L313 85.7L319 88.5L326 92.3L333 97.0L339 101.2L346 104.4L355 107.3L363 109.5L368 112.2L374 114.4L380 116.0L387 117.9L392 118.6L399 121.8L404 125.0L412 128.1L420 130.0L430 127.1L440 124.3L451 119.7L462 116.2L475 112.6L485 109.9L493 107.5L503 105.8L511 103.8L519 101.2L528 97.7L536 94.7L544 92.0L551 90.0L559 86.8L569 84.9L577 81.9L583 78.4L592 75.4L601 71.8L608 69.6L619 68.3L630 66.2L640 63.8L647 60.7L654 58.7L661 55.5L670 51.2L675 48.6L683 45.9L692 43.3L700 40.0L708 41.9L714 43.5L724 44.6L732 46.9L744 49.0L755 51.9L763 54.8L773 57.7L781 61.0L789 65.3L797 67.8L803 70.4L810 73.1L816 76.7L824 78.5L831 81.2L835 83.2L842 85.5L849 87.4L856 89.2L861 91.8L867 95.0L877 97.3L884 100.6L891 104.6L897 108.2L904 111.2L909 114.8L918 117.8L924 120.8L932 122.9L940 125.0L950 124.4L957 123.0L965 123.7L973 123.2L982 120.7L992 119.2L1004 117.7L1014 117.2L1021 115.5L1028 112.9L1038 111.8L1046 109.9L1055 107.1L1062 105.2L1071 104.0L1081 102.4L1089 100.7L1096 99.5L1102 96.7L1109 94.3L1118 91.6L1125 87.6L1136 84.6L1145 82.2L1154 80.6L1163 80.1L1169 77.9L1176 76.8L1181 74.7L1186 72.7L1192 71.6L1200 70.0L1205 70.8L1209 72.5L1216 73.4L1221 74.3L1228 76.2L1235 77.1L1241 80.0L1247 81.8L1253 81.6L1257 82.3L1265 84.0L1273 84.6L1282 86.3L1290 86.8L1298 88.9L1305 91.2L1312 93.1L1317 94.8L1323 94.8L1330 95.9L1335 97.2L1340 98.6L1344 100.1L1346 100.7L1352 101.8L1357 103.8L1363 106.1L1368 108.0L1378 110.6L1385 113.8L1392 116.7L1400 120.0L1408 118.1L1415 115.1L1420 112.4L1427 108.7L1432 107.6L1437 105.6L1441 103.3L1447 101.6L1454 99.6L1461 96.3L1467 92.8L1471 90.2L1476 87.2L1477 85.3L1482 82.1L1487 78.6L1495 76.7L1503 73.8L1512 71.9L1522 70.2L1531 67.5L1539 64.9L1545 62.6L1552 59.4L1560 57.8L1565 57.2L1573 54.9L1580 53.0L1585 52.7L1592 51.7L1595 51.3L1600 50.0V200H0Z"/></svg>
+      <div class="container">
+        <div class="works-head">
+          <h2 class="title">制作実績</h2>
+          <p class="lead">掲載している作品は、すべて自主制作です。ココナラでのご依頼（名刺）も、2件納品し、どちらも評価★5をいただきました。実際のご依頼も、同じ進め方・同じ品質で制作します。</p>
+        </div>
+        <ul class="works">
+          <li class="work work--cards">
+            <a class="work__link" href="gallery/#koushiya">
+              <div class="work__stage"><img class="piece piece--1" src="gallery/images/koushiya-okami-front-600.webp" srcset="gallery/images/koushiya-okami-front-600.webp 600w, gallery/images/koushiya-okami-front.webp 1792w" sizes="(min-width: 1024px) 560px, 70vw" width="1792" height="1083" alt="温泉旅館「湯宿 格戸」の女将の名刺の表。丸窓に縦格子の印と、名前・住所"><img class="piece piece--2" src="gallery/images/koushiya-back-600.webp" srcset="gallery/images/koushiya-back-600.webp 600w, gallery/images/koushiya-back.webp 1792w" sizes="(min-width: 1024px) 560px, 70vw" width="1792" height="1083" alt="同じ名刺の裏。墨色の地に、格子の細い線と「格子の向こうに、湯けむりと静けさを。」"><img class="piece piece--3" src="gallery/images/soyogi-incho-front-600.webp" srcset="gallery/images/soyogi-incho-front-600.webp 600w, gallery/images/soyogi-incho-front.webp 1792w" sizes="(min-width: 1024px) 560px, 70vw" width="1792" height="1083" alt="「そよぎ皮ふ科」の院長の名刺の表。二枚の葉の印と、名前・住所"><img class="piece piece--4" src="gallery/images/soyogi-back-600.webp" srcset="gallery/images/soyogi-back-600.webp 600w, gallery/images/soyogi-back.webp 1792w" sizes="(min-width: 1024px) 560px, 70vw" width="1792" height="1083" alt="同じ名刺の裏。淡い緑の地に、診療時間の表"></div>
+              <div class="work__body">
+                <h3 class="work__title">旅館と皮膚科クリニックの名刺</h3>
+                <p class="work__tag">名刺（両面）｜旅館・クリニック</p>
+                <p class="work__text">役職の違うスタッフが、同じ型で使える名刺です。旅館は格子戸、皮膚科は風にそよぐ葉から、名前にちなんだ印を作りました。皮膚科の裏には、診療時間の表を入れています。</p>
+                <ul class="work__points"><li>表は役職や名前だけを差し替え、裏は全員共通に</li><li>入稿用PDFと、文字を打ち替えられるデータまで制作</li></ul>
+                <p class="work__more">作品集で見る<span aria-hidden="true">→</span></p>
+              </div>
+            </a>
+          </li>
+          <li class="work work--menu">
+            <a class="work__link" href="works/izakaya/">
+              <div class="work__stage"><img class="piece piece--1" src="images/top/izakaya-p8.webp" width="640" height="906" alt="メニュー表の表紙。上は夜の色に白抜きの店名「三日月酒場」と和紙の三日月、下の和紙に縦書きの「お品書き」" loading="lazy"><img class="piece piece--2" src="images/top/izakaya-p3.webp" width="640" height="906" alt="焼きもののページ。焼き鳥の写真と縦書きの品書き" loading="lazy"><img class="piece piece--3" src="images/top/izakaya-p6.webp" width="640" height="906" alt="甘味のページ。抹茶・あずき・白玉・アイスの写真と二段の品書き" loading="lazy"></div>
+              <div class="work__body">
+                <h3 class="work__title">居酒屋のメニュー表「三日月酒場」</h3>
+                <p class="work__tag">メニュー表（A4・8ページ）｜居酒屋</p>
+                <p class="work__text">品数の多い居酒屋のメニューは、料理名と値段が並ぶだけだと、何を頼めばいいかが伝わりにくくなります。ふらっと入ったお客様にも、おすすめと値段がすぐ伝わるように、1ページ1ジャンルに分けて組みました。</p>
+                <ul class="work__points"><li>各ページの一押しを、写真の料理にそろえる</li><li>店名・ロゴ・和紙の地・飾りは自分で作成</li></ul>
+                <p class="work__more">制作の解説を読む<span aria-hidden="true">→</span></p>
+              </div>
+            </a>
+          </li>
+          <li class="work work--nurse">
+            <a class="work__link" href="works/nurse/">
+              <div class="work__stage"><img class="piece piece--1" src="gallery/images/nurse-flyer-600.webp" width="600" height="849" alt="A4縦の看護師募集チラシ。「手は、覚えている。」の見出しと手元の写真、入職後の流れと募集要項" loading="lazy"><img class="piece piece--2" src="gallery/images/nurse-sp-400.webp" width="400" height="866" alt="クリニックの採用LPを、スマホで表示したところ" loading="lazy"><img class="piece piece--3" src="images/top/nurse-banner-2-sq.webp" width="640" height="640" alt="求人バナー。「夜は、家で過ごす看護師に。」と、曜日と午前・午後の勤務の表" loading="lazy"></div>
+              <div class="work__body">
+                <h3 class="work__title">クリニックの看護師採用セット</h3>
+                <p class="work__tag">採用LP＋求人バナー＋チラシ｜クリニック</p>
+                <p class="work__text">ブランクが不安で、面接の前に辞退されてしまう。その悩みに「手は、覚えている。気持ちが追いつくまで、となりで。」の言葉で、入職後の最初の1か月を具体的に見せました。同じルールで、求人バナー3案と院内に貼るチラシも制作しています。</p>
+                <ul class="work__points"><li>求人で示す条件を省かず、性別・年齢を限らない言葉で</li><li>LP・バナー・チラシで、色・線・余白の使い方をそろえる</li></ul>
+                <p class="work__more">制作の解説を読む<span aria-hidden="true">→</span></p>
+              </div>
+            </a>
+          </li>
+          <li class="work work--thumbs">
+            <a class="work__link" href="gallery/#thumbnail">
+              <div class="work__stage"><img class="piece piece--1" src="gallery/images/thumb-career-640.webp" width="640" height="360" alt="ビジネス転職のサムネイル：窓辺に立つスーツの人の後ろ姿の写真に、白と黄色の極太文字で「その転職、まだ早いかも？」、赤い3で「転職前に確かめる3つ」。上に赤い帯で「知らないと大ピンチ」" loading="lazy"><img class="piece piece--2" src="gallery/images/thumb-vlog-640.webp" width="640" height="360" alt="旅行Vlogのサムネイル：雪の残る冬の海辺の写真の左上に、白い明朝で「ひとり旅」、手書きふうの文字で「冬の港町で1泊2日」" loading="lazy"><img class="piece piece--3" src="gallery/images/thumb-nisa-640.webp" width="640" height="360" alt="新NISAのサムネイル：白い地に紺の極太文字で「新NISA」、赤い吹き出しで「迷ったらここから」、赤い特大の3で「最初に決める3つ」。右にスマホを持つ手の写真" loading="lazy"><img class="piece piece--4" src="gallery/images/thumb-workout-640.webp" width="640" height="360" alt="宅トレのサムネイル：ダンベルを持つ人の後ろ姿の写真の左に、黒の「二の腕トレ」、赤い5で「ダンベルで5種目」、赤い特大の「10分」" loading="lazy"></div>
+              <div class="work__body">
+                <h3 class="work__title">YouTubeのサムネイル</h3>
+                <p class="work__tag">サムネイル（8ジャンル）｜YouTube</p>
+                <p class="work__text">一覧を流し見する人に、ひと目で動画の中身が伝わるように作りました。転職・旅行・お金・運動など、ジャンルごとに色と文字の組み方を変えています。</p>
+                <ul class="work__points"><li>文字は、スマホの一覧の大きさで読めるか確認</li><li>あとで文字を直せるPSDも制作</li></ul>
+                <p class="work__more">作品集で見る<span aria-hidden="true">→</span></p>
+              </div>
+            </a>
+          </li>
+          <li class="work work--lumio">
+            <a class="work__link" href="works/lumio/">
+              <div class="work__stage"><img class="piece piece--1" src="gallery/images/lumio-sp-400.webp" width="400" height="866" alt="美容サロン Lumio のLPを、スマホで表示したところ" loading="lazy"><img class="piece piece--2" src="gallery/images/lumio-flyer-600.webp" width="600" height="849" alt="A4縦のオープン告知チラシ。かすみ草とロングヘアの写真と、縦書きの言葉" loading="lazy"><img class="piece piece--3" src="gallery/images/lumio-richmenu-800.webp" width="800" height="540" alt="LINEのリッチメニュー。6つのマスに「初回のご予約」「メニュー・料金」など" loading="lazy"></div>
+              <div class="work__body">
+                <h3 class="work__title">美容サロン「Lumio」</h3>
+                <p class="work__tag">LP＋チラシ＋バナー＋SNS画像｜美容サロン</p>
+                <p class="work__text">髪質改善トリートメントのLP。働く女性に向けて「乾かすだけで、朝がひとつ軽くなる。」を、白と余白で静かに伝える構成にしました。同じ言葉と色で、チラシ・バナー3案・LINEのリッチメニュー・予約サイト用の画像・Instagram投稿も制作しています。</p>
+                <ul class="work__points"><li>LPと販促物をまとめて制作</li><li>効果を言い切らない表記・素材写真を使用</li></ul>
+                <p class="work__more">制作の解説を読む<span aria-hidden="true">→</span></p>
+              </div>
+            </a>
+          </li>
+          <li class="work work--koharu">
+            <a class="work__link" href="https://shimaponworks.github.io/koharu/" target="_blank" rel="noopener">
+              <div class="work__stage"><img class="piece piece--1" src="gallery/images/koharu-sp1-400.webp" width="400" height="902" alt="果実工房こはるの楽天用スマホ画像の1枚目。スプーンにのったいちごの果肉の寄りの写真と、透明のふたをした8個のジュレの箱" loading="lazy"><img class="piece piece--2" src="images/top/koharu-thumb1.webp" width="640" height="640" alt="商品画像1枚目。木のテーブルの上の、透明のふたをした8個入りのジュレの箱と商品名" loading="lazy"><img class="piece piece--3" src="images/top/koharu-thumb2.webp" width="640" height="640" alt="商品画像2枚目。白桃・マスカット・みかん・いちごの4つの味のジュレを、同じ高さまで入れて並べたカップ" loading="lazy"></div>
+              <div class="work__body">
+                <h3 class="work__title">果実工房こはる</h3>
+                <p class="work__tag">ネットショップ｜楽天市場</p>
+                <p class="work__text">食品ギフトの商品ページ。スマホ用の縦長画像11枚と商品画像3枚、楽天用のHTMLまで制作しました。</p>
+                <ul class="work__points"><li>楽天の仕様とガイドラインに対応</li><li>食品表示を省略せずに掲載</li></ul>
+                <p class="work__more">サイトを見る<span aria-hidden="true">→</span></p>
+              </div>
+            </a>
+          </li>
+        </ul>
+        <div class="works__more"><a class="btn btn--dark" href="gallery/">ほかの作品も見る</a>
+        <p class="note">※実際のご依頼では、お客様の写真や素材サイトの写真を使って制作します。</p></div>
       </div>
     </section>
 
     <!-- ===== お悩み ===== -->
-    <section class="section" aria-labelledby="worry-title">
-      <div class="container container--narrow">
-        <div class="heading">
-          <p class="heading__en">For you</p>
-          <h2 class="heading__ja" id="worry-title">こんなこと、<br class="sp-only">ありませんか？</h2>
-        </div>
-        <ul class="worry">
+    <section class="sec sec--worry" aria-labelledby="worry-title">
+      <div class="container split">
+        <h2 class="vhead" id="worry-title">こんなこと、<br>ありませんか？</h2>
+        <div><ul class="worry">
           <li>名刺やチラシを、お店の雰囲気に合わせて作りたい</li>
           <li>自分で作ったチラシが、なんだか見づらい</li>
           <li>ホームページがない、または何年も前のまま</li>
           <li>ネットショップの商品ページを、もっと見やすくしたい</li>
           <li>何から頼めばいいのか、そもそもよくわからない</li>
         </ul>
-        <p class="worry__answer">ひとつでも当てはまったら、<br class="sp-only">お気軽にご相談ください。<br>何を載せるかを整理するところから、<br class="sp-only">いっしょに進めます。</p>
+        <p class="worry__answer">ひとつでも当てはまったら、<br class="sp-only">お気軽にご相談ください。<br>何を載せるかを整理するところから、<br class="sp-only">いっしょに進めます。</p></div>
       </div>
     </section>
 
     <!-- ===== できること ===== -->
-    <section class="section section--alt" id="service" aria-labelledby="service-title">
+    <section class="sec sec--service" id="service" aria-labelledby="service-title">
       <div class="container">
-        <div class="heading">
-          <p class="heading__en">Service</p>
-          <h2 class="heading__ja" id="service-title">できること</h2>
-        </div>
+        <div class="works-head"><h2 class="title" id="service-title">できること</h2>
+        <p class="lead">何を載せるかの整理から、文章・デザイン・データ作りまで、一人で対応します。</p></div>
         <ul class="skills">
           <li><h3>名刺・ショップカード</h3><p>両面で作り、印刷所に入稿できるデータでお渡しします。2人目からは、同じデザインで名前を打ち替えてお作りします（1人＋500円）。</p></li>
           <li><h3>チラシ・メニュー表</h3><p>お店のチラシやメニュー表、価格表を作ります。印刷用のデータと、あとで直せるデータをお渡しします。</p></li>
@@ -116,148 +186,39 @@
           <li><h3>ネットショップの商品ページ</h3><p>楽天市場・Yahoo!ショッピングの縦長の商品画像と、ページのHTMLを作ります。</p></li>
           <li><h3>データ入力・ページの手直し</h3><p>紙や画像の表をExcelに整理します。今あるページの文章や写真の差し替えもお受けします。</p></li>
         </ul>
-        <p class="note note--center">何を載せるかの整理から、文章・デザイン・データ作りまで、一人で対応します。</p>
-      </div>
-    </section>
-
-    <!-- ===== 制作実績 ===== -->
-    <section class="section" id="works">
-      <div class="container">
-        <div class="heading">
-          <p class="heading__en">Works</p>
-          <h2 class="heading__ja">制作実績</h2>
-          <p class="heading__lead">掲載している作品は、すべて自主制作です。ココナラでのご依頼（名刺）も、2件納品し、どちらも評価★5をいただきました。<br class="pc-only">実際のご依頼も、同じ進め方・同じ品質で制作します。</p>
-        </div>
-
-        <ul class="works">
-          <li class="work">
-            <a class="work__link" href="gallery/#koushiya">
-              <div class="work__screens work__screens--grid"><figure class="work__shot"><img src="gallery/images/koushiya-okami-front-600.webp" width="600" height="363" alt="温泉旅館「湯宿 格戸」の女将の名刺の表。丸窓に縦格子の印と、名前・住所" loading="lazy"><figcaption>旅館 表</figcaption></figure><figure class="work__shot"><img src="gallery/images/koushiya-back-600.webp" width="600" height="363" alt="同じ名刺の裏。墨色の地に、格子の細い線と「格子の向こうに、湯けむりと静けさを。」" loading="lazy"><figcaption>旅館 裏</figcaption></figure><figure class="work__shot"><img src="gallery/images/soyogi-incho-front-600.webp" width="600" height="363" alt="「そよぎ皮ふ科」の院長の名刺の表。二枚の葉の印と、名前・住所" loading="lazy"><figcaption>皮膚科 表</figcaption></figure><figure class="work__shot"><img src="gallery/images/soyogi-back-600.webp" width="600" height="363" alt="同じ名刺の裏。淡い緑の地に、診療時間の表" loading="lazy"><figcaption>皮膚科 裏</figcaption></figure></div>
-              <div class="work__body">
-                <p class="work__tag">名刺（両面）｜旅館・クリニック</p>
-                <h3 class="work__title">旅館と皮膚科クリニックの名刺</h3>
-                <p class="work__text">役職の違うスタッフが、同じ型で使える名刺です。旅館は格子戸、皮膚科は風にそよぐ葉から、名前にちなんだ印を作りました。皮膚科の裏には、診療時間の表を入れています。</p>
-                <ul class="work__points">
-                  <li>表は役職や名前だけを差し替え、裏は全員共通に</li>
-                  <li>入稿用PDFと、文字を打ち替えられるデータまで制作</li>
-                </ul>
-                <p class="work__more">作品集で見る<span aria-hidden="true">→</span></p>
-              </div>
-            </a>
-          </li>
-          <li class="work">
-            <a class="work__link" href="works/izakaya/">
-              <div class="work__screens"><figure class="work__shot" style="--r: 0.708"><img src="images/card/izakaya-p8.webp" width="300" height="424" alt="メニュー表の表紙。上は夜の色に白抜きの店名「三日月酒場」と和紙の三日月、下の和紙に縦書きの「お品書き」" loading="lazy"><figcaption>表紙</figcaption></figure><figure class="work__shot" style="--r: 0.708"><img src="images/card/izakaya-p3.webp" width="300" height="424" alt="焼きもののページ。焼き鳥の写真と縦書きの品書き" loading="lazy"><figcaption>焼きもの</figcaption></figure><figure class="work__shot" style="--r: 0.708"><img src="images/card/izakaya-p6.webp" width="300" height="424" alt="甘味のページ。抹茶・あずき・白玉・アイスの写真と二段の品書き" loading="lazy"><figcaption>甘味</figcaption></figure></div>
-              <div class="work__body">
-                <p class="work__tag">メニュー表（A4・8ページ）｜居酒屋</p>
-                <h3 class="work__title">居酒屋のメニュー表「三日月酒場」</h3>
-                <p class="work__text">品数の多い居酒屋のメニューは、料理名と値段が並ぶだけだと、何を頼めばいいかが伝わりにくくなります。ふらっと入ったお客様にも、おすすめと値段がすぐ伝わるように、1ページ1ジャンルに分けて組みました。</p>
-                <ul class="work__points">
-                  <li>各ページの一押しを、写真の料理にそろえる</li>
-                  <li>店名・ロゴ・和紙の地・飾りは自分で作成</li>
-                </ul>
-                <p class="work__more">制作の解説を読む<span aria-hidden="true">→</span></p>
-              </div>
-            </a>
-          </li>
-          <li class="work">
-            <a class="work__link" href="works/nurse/">
-              <div class="work__screens"><figure class="work__shot" style="--r: 0.708"><img src="images/card/nurse-flyer.webp" width="300" height="424" alt="A4縦の看護師募集チラシ。「手は、覚えている。」の見出しと手元の写真、入職後の流れと募集要項" loading="lazy"><figcaption>チラシ</figcaption></figure><figure class="work__shot" style="--r: 0.462"><img src="images/card/nurse-sp.webp" width="240" height="519" alt="クリニックの採用LPを、スマホで表示したところ" loading="lazy"><figcaption>LP</figcaption></figure><figure class="work__shot" style="--r: 1"><img src="images/card/nurse-banner.webp" width="300" height="300" alt="求人バナー。「夜は、家で過ごす看護師に。」と、曜日と午前・午後の勤務の表" loading="lazy"><figcaption>求人バナー</figcaption></figure></div>
-              <div class="work__body">
-                <p class="work__tag">採用LP＋求人バナー＋チラシ｜クリニック</p>
-                <h3 class="work__title">クリニックの看護師採用セット</h3>
-                <p class="work__text">ブランクが不安で、面接の前に辞退されてしまう。その悩みに「手は、覚えている。気持ちが追いつくまで、となりで。」の言葉で、入職後の最初の1か月を具体的に見せました。同じルールで、求人バナー3案と院内に貼るチラシも制作しています。</p>
-                <ul class="work__points">
-                  <li>求人で示す条件を省かず、性別・年齢を限らない言葉で</li>
-                  <li>LP・バナー・チラシで、色・線・余白の使い方をそろえる</li>
-                </ul>
-                <p class="work__more">制作の解説を読む<span aria-hidden="true">→</span></p>
-              </div>
-            </a>
-          </li>
-          <li class="work">
-            <a class="work__link" href="gallery/#thumbnail">
-              <div class="work__screens work__screens--grid"><figure class="work__shot"><img src="gallery/images/thumb-career-640.webp" width="640" height="360" alt="ビジネス転職のサムネイル：窓辺に立つスーツの人の後ろ姿の写真に、白と黄色の極太文字で「その転職、まだ早いかも？」、赤い3で「転職前に確かめる3つ」。上に赤い帯で「知らないと大ピンチ」" loading="lazy"><figcaption>ビジネス転職</figcaption></figure><figure class="work__shot"><img src="gallery/images/thumb-vlog-640.webp" width="640" height="360" alt="旅行Vlogのサムネイル：雪の残る冬の海辺の写真の左上に、白い明朝で「ひとり旅」、手書きふうの文字で「冬の港町で1泊2日」" loading="lazy"><figcaption>旅行Vlog</figcaption></figure><figure class="work__shot"><img src="gallery/images/thumb-nisa-640.webp" width="640" height="360" alt="新NISAのサムネイル：白い地に紺の極太文字で「新NISA」、赤い吹き出しで「迷ったらここから」、赤い特大の3で「最初に決める3つ」。右にスマホを持つ手の写真" loading="lazy"><figcaption>新NISA</figcaption></figure><figure class="work__shot"><img src="gallery/images/thumb-workout-640.webp" width="640" height="360" alt="宅トレのサムネイル：ダンベルを持つ人の後ろ姿の写真の左に、黒の「二の腕トレ」、赤い5で「ダンベルで5種目」、赤い特大の「10分」" loading="lazy"><figcaption>宅トレ</figcaption></figure></div>
-              <div class="work__body">
-                <p class="work__tag">サムネイル（8ジャンル）｜YouTube</p>
-                <h3 class="work__title">YouTubeのサムネイル</h3>
-                <p class="work__text">一覧を流し見する人に、ひと目で動画の中身が伝わるように作りました。転職・旅行・お金・運動など、ジャンルごとに色と文字の組み方を変えています。</p>
-                <ul class="work__points">
-                  <li>文字は、スマホの一覧の大きさで読めるか確認</li>
-                  <li>あとで文字を直せるPSDも制作</li>
-                </ul>
-                <p class="work__more">作品集で見る<span aria-hidden="true">→</span></p>
-              </div>
-            </a>
-          </li>
-          <li class="work">
-            <a class="work__link" href="works/lumio/">
-              <div class="work__screens"><figure class="work__shot" style="--r: 0.462"><img src="images/card/lumio-sp.webp" width="240" height="519" alt="美容サロン Lumio のLPを、スマホで表示したところ" loading="lazy"><figcaption>LP</figcaption></figure><figure class="work__shot" style="--r: 0.708"><img src="images/card/lumio-flyer.webp" width="300" height="424" alt="A4縦のオープン告知チラシ。かすみ草とロングヘアの写真と、縦書きの言葉" loading="lazy"><figcaption>チラシ</figcaption></figure><figure class="work__shot" style="--r: 1.481"><img src="images/card/lumio-richmenu.webp" width="600" height="405" alt="LINEのリッチメニュー。6つのマスに「初回のご予約」「メニュー・料金」など" loading="lazy"><figcaption>リッチメニュー</figcaption></figure></div>
-              <div class="work__body">
-                <p class="work__tag">LP＋チラシ＋バナー＋SNS画像｜美容サロン</p>
-                <h3 class="work__title">美容サロン「Lumio」</h3>
-                <p class="work__text">髪質改善トリートメントのLP。働く女性に向けて「乾かすだけで、朝がひとつ軽くなる。」を、白と余白で静かに伝える構成にしました。同じ言葉と色で、チラシ・バナー3案・LINEのリッチメニュー・予約サイト用の画像・Instagram投稿も制作しています。</p>
-                <ul class="work__points">
-                  <li>LPと販促物をまとめて制作</li>
-                  <li>効果を言い切らない表記・素材写真を使用</li>
-                </ul>
-                <p class="work__more">制作の解説を読む<span aria-hidden="true">→</span></p>
-              </div>
-            </a>
-          </li>
-          <li class="work">
-            <a class="work__link" href="https://shimaponworks.github.io/koharu/" target="_blank" rel="noopener">
-              <div class="work__screens"><figure class="work__shot" style="--r: 0.444"><img src="images/card/koharu-sp1.webp" width="240" height="541" alt="果実工房こはるの楽天用スマホ画像の1枚目。スプーンにのったいちごの果肉の寄りの写真と、透明のふたをした8個のジュレの箱" loading="lazy"><figcaption>スマホ</figcaption></figure><figure class="work__shot" style="--r: 1"><img src="images/card/koharu-thumb1.webp" width="300" height="300" alt="商品画像1枚目。木のテーブルの上の、透明のふたをした8個入りのジュレの箱と商品名" loading="lazy"><figcaption>商品画像</figcaption></figure><figure class="work__shot" style="--r: 1"><img src="images/card/koharu-thumb2.webp" width="300" height="300" alt="商品画像2枚目。白桃・マスカット・みかん・いちごの4つの味のジュレを、同じ高さまで入れて並べたカップ" loading="lazy"><figcaption>商品画像</figcaption></figure></div>
-              <div class="work__body">
-                <p class="work__tag">ネットショップ｜楽天市場</p>
-                <h3 class="work__title">果実工房こはる</h3>
-                <p class="work__text">食品ギフトの商品ページ。スマホ用の縦長画像11枚と商品画像3枚、楽天用のHTMLまで制作しました。</p>
-                <ul class="work__points">
-                  <li>楽天の仕様とガイドラインに対応</li>
-                  <li>食品表示を省略せずに掲載</li>
-                </ul>
-                <p class="work__more">サイトを見る<span aria-hidden="true">→</span></p>
-              </div>
-            </a>
-          </li>
-        </ul>
-        <p class="works__more"><a class="btn btn--outline-dark" href="gallery/">ほかの作品も見る</a></p>
-        <p class="note note--center">※実際のご依頼では、お客様の写真や素材サイトの写真を使って制作します。</p>
       </div>
     </section>
 
     <!-- ===== 料金の目安 ===== -->
-    <section class="section section--alt" id="price" aria-labelledby="price-title">
-      <div class="container container--narrow">
-        <div class="heading">
-          <p class="heading__en">Price</p>
-          <h2 class="heading__ja" id="price-title">料金の目安</h2>
-          <p class="heading__lead">内容をうかがってから、<br class="sp-only">お見積りをお出しします。</p>
-        </div>
+    <section class="sec sec--price" id="price" aria-labelledby="price-title">
+      <div class="container split">
+        <h2 class="vhead" id="price-title">料金の目安</h2>
+        <div>
+        <p class="lead">内容をうかがってから、お見積りをお出しします。</p>
         <p class="price__group">画像・印刷物・データ入力は、ココナラで出品しています。今は先着5名様の価格・特典です（お1人様1回まで）。</p>
         <ul class="price">
           <li class="price__item">
-            <div><h3 class="price__name">チラシ（A4片面）</h3><p class="price__desc">印刷用PDF・PNG・Illustratorデータ（.ai）。両面は＋3,000円</p></div>
+            <div><h3 class="price__name">チラシ<span>（A4片面）</span></h3><p class="price__desc">印刷用PDF・PNG・Illustratorデータ（.ai）。両面は＋3,000円</p></div>
             <p class="price__value">4,000<span>円</span></p>
           </li>
           <li class="price__item">
-            <div><h3 class="price__name">メニュー表・価格表（A4片面）</h3><p class="price__desc">印刷用PDF・PNG・Illustratorデータ（.ai）</p></div>
+            <div><h3 class="price__name">メニュー表・価格表<span>（A4片面）</span></h3><p class="price__desc">印刷用PDF・PNG・Illustratorデータ（.ai）</p></div>
             <p class="price__value">3,000<span>円</span></p>
           </li>
           <li class="price__item">
-            <div><h3 class="price__name">名刺・ショップカード（両面・1件分）</h3><p class="price__desc">ポイントカード（スタンプカード）も同じ値段です。入稿用PDF・PNG・Illustratorデータ（.ai。あとで氏名などを打ち替えられるデータ）。2人目からは同じデザインで1人＋500円（1件5人分まで）。裏の簡単な地図は＋500円。画像のロゴのデータ化（AI・PDF・SVG）は＋1,000円</p></div>
+            <div><h3 class="price__name">名刺・ショップカード<span>（両面・1件分）</span></h3><p class="price__desc">ポイントカード（スタンプカード）も同じ値段です。入稿用PDF・PNG・Illustratorデータ（.ai。あとで氏名などを打ち替えられるデータ）。2人目からは同じデザインで1人＋500円（1件5人分まで）。裏の簡単な地図は＋500円。画像のロゴのデータ化（AI・PDF・SVG）は＋1,000円</p></div>
             <p class="price__value">3,000<span>円</span></p>
           </li>
           <li class="price__item">
-            <div><h3 class="price__name">席札（結婚式・30名まで）</h3><p class="price__desc">通常価格です（先着価格ではありません）。31名からは10名ごとに＋500円。印刷は別です</p></div>
+            <div><h3 class="price__name">席札<span>（結婚式・30名まで）</span></h3><p class="price__desc">通常価格です（先着価格ではありません）。31名からは10名ごとに＋500円。印刷は別です</p></div>
             <p class="price__value">2,000<span>円</span></p>
           </li>
           <li class="price__item">
-            <div><h3 class="price__name">バナー・SNS投稿画像（1枚）</h3><p class="price__desc">Instagramの投稿、ホームページ・ネットショップ用など。PNG・JPG・PSD。同じテーマ・同じサイズで、デザインの違う3枚のセットは4,000円</p></div>
+            <div><h3 class="price__name">バナー・SNS投稿画像<span>（1枚）</span></h3><p class="price__desc">Instagramの投稿、ホームページ・ネットショップ用など。PNG・JPG・PSD。同じテーマ・同じサイズで、デザインの違う3枚のセットは4,000円</p></div>
             <p class="price__value">1,500<span>円</span></p>
           </li>
           <li class="price__item">
-            <div><h3 class="price__name">YouTube・ココナラのサムネイル（1枚）</h3><p class="price__desc">PNG・PSD（あとで文字を直せるデータ）</p></div>
+            <div><h3 class="price__name">YouTube・ココナラのサムネイル<span>（1枚）</span></h3><p class="price__desc">PNG・PSD（あとで文字を直せるデータ）</p></div>
             <p class="price__value">1,000<span>円</span></p>
           </li>
           <li class="price__item">
@@ -268,7 +229,7 @@
         <p class="price__group">ページの制作・コーディング・手直しは、ココナラの見積り（個別のご依頼）でお受けします。ご相談はLINEでどうぞ。</p>
         <ul class="price">
           <li class="price__item">
-            <div><h3 class="price__name">LPの制作（1ページ）</h3><p class="price__desc">構成・文章・デザイン・コーディング、スマホ対応。お店の紹介ページにも。ファイル（ZIP）でお渡しします。公開作業（お客様のサーバーへのアップロード、または無料の公開サービスでの公開）は+3,000円。WordPress・STUDIOでの制作はお受けしていません</p></div>
+            <div><h3 class="price__name">LPの制作<span>（1ページ）</span></h3><p class="price__desc">構成・文章・デザイン・コーディング、スマホ対応。お店の紹介ページにも。ファイル（ZIP）でお渡しします。公開作業（お客様のサーバーへのアップロード、または無料の公開サービスでの公開）は+3,000円。WordPress・STUDIOでの制作はお受けしていません</p></div>
             <p class="price__value">20,000<span>円〜</span></p>
           </li>
           <li class="price__item">
@@ -291,20 +252,20 @@
           <li>実績を積んでいる段階のため、一般的な相場より抑えた価格にしています。ご予算に合わせたご相談も歓迎しています。</li>
         </ul>
         <div class="price__buttons">
-          <a class="btn btn--line" href="https://lin.ee/WGGFmbW" target="_blank" rel="noopener"><svg class="btn__icon" aria-hidden="true"><use href="#i-line"/></svg>LINEで相談する</a>
-          <a class="btn btn--outline-dark" href="https://coconala.com/users/3020986" target="_blank" rel="noopener">ココナラで依頼する</a>
+          <a class="btn btn--line " href="https://lin.ee/WGGFmbW" target="_blank" rel="noopener"><svg class="btn__icon" aria-hidden="true"><use href="#i-line"/></svg>LINEで相談する</a>
+          <a class="btn btn--dark" href="https://coconala.com/users/3020986" target="_blank" rel="noopener">ココナラで依頼する</a>
+        </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== ご依頼の流れ ===== -->
-    <section class="section" id="flow" aria-labelledby="flow-title">
+    <!-- ===== ご依頼の流れ（尾根を歩く） ===== -->
+    <section class="sec sec--flow" id="flow" aria-labelledby="flow-title">
       <div class="container">
-        <div class="heading">
-          <p class="heading__en">Flow</p>
-          <h2 class="heading__ja" id="flow-title">ご依頼の流れ</h2>
-        </div>
-        <ol class="flow">
+        <h2 class="title" id="flow-title">ご依頼の流れ</h2>
+        <div class="trail">
+          <svg class="trail__line" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 292L60 282 100 262 140 270 190 238 240 246 300 220 350 196 400 206 450 170 500 178 560 150 610 160 660 122 700 130 760 104 820 112 870 78 900 70 960 84 1010 48 1060 40 1100 22 1140 34 1200 46"/></svg>
+          <ol class="flow">
           <li><span class="flow__num">1</span><h3>LINEでご相談</h3><p>「こんなチラシがほしい」「ホームページを作りたい」のひと言からで大丈夫です。</p></li>
           <li><span class="flow__num">2</span><h3>ヒアリング</h3><p>お店やサービスのこと、見てほしい人のことをうかがいます。</p></li>
           <li><span class="flow__num">3</span><h3>お見積り・構成案</h3><p>金額と、載せる内容・順番をご提案します。</p></li>
@@ -312,16 +273,14 @@
           <li><span class="flow__num">5</span><h3>確認・修正</h3><p>気になるところを直します。ページの制作は、修正の回数をお見積りの際に決めます。</p></li>
           <li><span class="flow__num">6</span><h3>納品・公開（ご希望の場合）</h3><p>印刷物は入稿用のデータ、画像はPNGなどで、ページは表示を確認してからお渡しします。公開作業をご希望の場合は、公開したページの表示も確認してからお渡しします。</p></li>
         </ol>
+        </div>
       </div>
     </section>
 
     <!-- ===== 大切にしていること ===== -->
-    <section class="section section--alt" aria-labelledby="policy-title">
-      <div class="container container--narrow">
-        <div class="heading">
-          <p class="heading__en">Policy</p>
-          <h2 class="heading__ja" id="policy-title">大切にしていること</h2>
-        </div>
+    <section class="sec sec--policy" aria-labelledby="policy-title">
+      <div class="container split">
+        <h2 class="vhead" id="policy-title">大切に<br>していること</h2>
         <ul class="policy__list">
           <li><strong>専門用語を使わずに説明します。</strong>デザインやホームページにくわしくなくても大丈夫です。</li>
           <li><strong>わからないことは、推測で進めません。</strong>確認してから作ります。</li>
@@ -332,12 +291,9 @@
     </section>
 
     <!-- ===== よくある質問 ===== -->
-    <section class="section" id="faq" aria-labelledby="faq-title">
+    <section class="sec sec--faq" id="faq" aria-labelledby="faq-title">
       <div class="container container--narrow">
-        <div class="heading">
-          <p class="heading__en">FAQ</p>
-          <h2 class="heading__ja" id="faq-title">よくあるご質問</h2>
-        </div>
+        <h2 class="title" id="faq-title">よくあるご質問</h2>
         <div class="faq-list">
           <details class="faq">
             <summary>どのくらいの期間でできますか？</summary>
@@ -367,13 +323,11 @@
       </div>
     </section>
 
-    <!-- ===== しまぽんについて ===== -->
-    <section class="section section--alt" id="about">
+    <!-- ===== 制作者について → 夕暮れの湖 ===== -->
+    <div class="dusk">
+    <section class="sec sec--about" id="about" aria-labelledby="about-title">
       <div class="container container--narrow">
-        <div class="heading">
-          <p class="heading__en">About</p>
-          <h2 class="heading__ja">制作者について</h2>
-        </div>
+        <h2 class="title" id="about-title">制作者について</h2>
         <div class="about">
           <img class="about__avatar" src="images/avatar.webp" width="240" height="240" alt="しまぽんのアイコン" loading="lazy">
           <div class="about__body">
@@ -386,27 +340,24 @@
       </div>
     </section>
 
-    <!-- ===== お問い合わせ ===== -->
     <section class="contact" id="contact">
+      <div class="contact__sun" aria-hidden="true"></div>
+      <svg class="ridge ridge--d1" viewBox="0 0 1600 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120.0L3 118.3L7 118.9L11 120.1L15 121.7L18 120.9L22 121.2L24 121.5L25 119.6L30 117.3L36 116.9L40 115.3L47 115.5L50 114.7L53 115.4L58 112.5L64 111.9L70 109.3L77 104.8L85 98.2L93 93.3L99 91.1L105 89.3L112 86.2L119 83.4L124 80.7L130 78.9L135 76.1L141 73.6L145 73.2L150 73.3L155 71.0L160 70.0L167 75.6L174 81.2L183 85.8L189 88.8L198 91.9L207 95.8L215 100.4L222 104.2L229 106.3L236 110.6L242 116.0L247 121.5L251 125.5L256 129.0L262 133.2L268 138.5L274 142.0L279 147.3L285 151.6L291 156.6L298 160.1L303 164.0L309 165.1L316 167.3L324 170.7L330 172.9L336 173.3L342 174.4L347 178.3L352 182.1L357 186.4L360 190.0L365 189.7L371 189.6L378 189.7L383 191.9L389 190.6L394 188.4L397 187.9L401 185.8L409 182.6L417 179.4L423 177.4L428 173.3L434 171.7L442 169.1L450 166.7L459 165.3L464 162.0L470 157.9L475 156.3L481 153.4L486 148.1L492 144.5L499 141.2L507 137.8L513 134.1L521 131.8L528 130.3L534 128.0L541 122.9L547 117.1L553 113.1L560 110.0L566 112.8L572 117.3L578 120.7L584 125.9L590 131.5L598 137.0L606 142.1L613 148.0L617 150.9L622 151.7L627 155.7L630 159.4L636 165.1L643 169.1L647 171.3L653 175.0L660 176.4L667 179.5L676 182.9L684 185.5L693 187.6L700 190.6L706 193.0L712 195.0L717 197.4L723 200.5L730 202.2L734 203.8L741 207.3L747 210.7L753 214.9L760 220.0L767 217.0L775 212.7L784 210.0L794 207.3L803 203.3L812 201.5L822 198.5L832 196.3L839 194.2L847 191.1L853 189.8L860 189.0L867 186.7L876 185.3L883 182.4L890 179.1L897 178.8L903 179.0L909 178.1L917 178.2L928 178.8L937 180.6L944 181.9L953 181.2L961 178.5L968 175.5L974 172.6L981 171.2L986 169.9L992 168.5L996 169.6L1000 170.0L1006 171.7L1014 175.4L1022 178.6L1028 181.6L1032 182.0L1039 182.3L1043 185.3L1048 186.8L1053 187.8L1058 190.1L1064 191.2L1068 192.6L1075 191.6L1082 190.1L1087 189.8L1093 191.6L1098 195.0L1103 198.0L1108 198.3L1111 200.8L1114 202.9L1117 205.1L1119 205.3L1121 206.2L1127 210.3L1132 213.6L1136 218.8L1143 222.5L1148 225.2L1153 227.6L1158 228.0L1160 230.0L1165 227.1L1171 222.9L1177 217.8L1183 214.2L1190 210.9L1195 206.8L1200 202.1L1207 197.0L1211 193.2L1216 190.5L1224 188.4L1230 184.9L1235 178.8L1240 174.4L1247 170.0L1254 167.3L1262 165.6L1269 162.3L1275 160.6L1281 159.2L1286 158.0L1291 155.5L1296 152.0L1301 149.6L1306 147.3L1310 144.7L1315 141.3L1317 137.4L1323 137.0L1327 135.6L1333 132.2L1340 130.0L1350 129.8L1361 131.4L1370 132.2L1378 132.8L1386 133.7L1394 136.5L1400 141.0L1407 144.2L1415 143.1L1422 144.1L1431 144.0L1440 144.8L1451 148.4L1462 151.8L1471 152.1L1482 154.3L1489 157.4L1497 160.2L1505 161.9L1512 164.6L1521 165.6L1529 168.8L1536 173.7L1540 177.3L1550 180.5L1558 181.5L1566 182.6L1574 185.0L1580 188.4L1588 194.0L1595 196.6L1600 200.0V400H0Z"/></svg>
+      <svg class="ridge ridge--d2" viewBox="0 0 1600 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 230.0L6 229.3L14 229.3L22 227.1L28 225.6L33 221.9L37 219.7L43 218.0L50 215.8L53 214.3L58 211.7L64 208.4L70 204.5L75 202.3L79 201.5L82 199.0L84 197.7L90 197.0L97 195.2L102 194.0L107 194.3L114 193.6L120 193.1L127 192.7L134 190.8L142 187.0L151 183.3L159 180.3L166 177.2L174 175.2L183 174.9L192 172.5L200 170.0L205 166.2L208 163.0L212 158.1L216 154.3L219 149.6L222 144.7L226 138.8L230 131.8L234 126.7L240 122.3L247 118.2L253 113.3L260 109.2L266 103.8L270 100.7L276 96.3L279 92.1L282 87.4L284 84.4L288 81.0L292 76.6L297 72.2L301 66.8L307 61.3L311 58.5L313 56.6L315 55.0L318 53.1L321 50.7L325 46.9L328 43.1L330 40.0L334 43.7L338 47.4L340 51.0L343 54.0L349 57.5L354 62.4L358 68.4L361 73.8L365 79.1L370 82.6L374 88.2L377 94.4L383 99.5L387 104.6L394 109.8L401 114.9L404 117.8L409 121.9L415 125.8L419 129.4L421 133.9L424 138.8L430 143.7L434 150.0L439 155.4L442 159.8L446 164.9L448 170.5L453 175.8L460 180.8L466 185.0L470 190.0L476 192.8L481 196.0L485 199.3L491 203.9L498 207.3L505 210.2L513 210.9L519 213.1L524 215.0L529 216.9L532 216.6L535 217.6L541 218.3L545 218.9L549 221.5L554 223.0L560 226.6L565 228.7L570 230.2L576 232.6L579 232.8L583 234.8L587 236.5L593 239.2L599 242.1L604 243.5L610 243.9L614 245.0L619 247.3L625 248.5L632 248.5L640 250.0L650 251.2L659 252.0L669 253.8L677 257.2L685 257.5L692 258.9L701 258.4L710 258.9L719 258.5L727 259.7L739 259.1L748 260.2L758 261.6L768 261.4L776 260.7L784 259.6L791 261.4L799 264.6L805 266.2L812 267.6L819 268.6L826 271.0L835 273.2L843 276.2L851 277.7L857 278.7L865 280.9L873 284.7L878 287.1L886 288.6L893 288.8L900 290.0L907 289.9L914 289.8L921 291.3L931 291.3L938 292.7L943 294.3L951 294.9L960 295.0L968 296.2L974 297.8L983 297.4L990 298.5L995 299.6L999 300.0L1006 300.8L1012 301.5L1020 301.8L1026 302.2L1035 302.1L1044 301.3L1053 301.9L1063 303.4L1070 303.5L1080 304.9L1089 302.2L1099 300.7L1106 299.5L1113 299.7L1124 299.0L1133 298.4L1141 299.6L1150 300.0L1153 297.1L1159 294.5L1162 291.3L1164 289.1L1171 285.4L1176 281.5L1182 278.3L1186 273.7L1192 272.4L1199 270.5L1206 266.8L1211 264.5L1216 262.9L1223 260.3L1230 257.1L1237 255.6L1246 253.8L1256 253.2L1263 250.3L1270 248.0L1277 245.0L1284 242.6L1291 237.9L1297 233.7L1303 233.6L1310 232.1L1317 229.4L1324 228.4L1332 226.2L1337 225.2L1343 222.6L1350 220.0L1358 214.6L1367 210.1L1373 206.1L1381 201.0L1387 198.9L1394 196.4L1401 193.3L1409 188.7L1414 186.6L1420 182.8L1427 178.7L1434 174.2L1442 172.0L1450 168.5L1457 166.8L1465 163.6L1476 159.7L1486 156.0L1496 154.6L1505 151.8L1513 149.6L1521 145.7L1531 143.4L1541 141.6L1549 140.2L1557 137.8L1563 133.8L1568 130.8L1576 127.9L1584 124.5L1592 122.5L1600 120.0V400H0Z"/></svg>
+      <div class="lake" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
       <div class="container contact__inner">
-        <p class="heading__en heading__en--light">Contact</p>
-        <h2 class="contact__title">まずは、お気軽に<br class="sp-only">ご相談ください</h2>
+        <h2 class="contact__title">まずは、お気軽に<br>ご相談ください</h2>
         <p class="contact__text">「まだ何も決まっていない」段階でも、<br class="sp-only">大丈夫です。<br>ご相談・お見積りは無料です。</p>
         <div class="contact__buttons">
           <a class="btn btn--line btn--lg" href="https://lin.ee/WGGFmbW" target="_blank" rel="noopener"><svg class="btn__icon" aria-hidden="true"><use href="#i-line"/></svg>LINEで相談する</a>
-          <a class="btn btn--outline-light btn--lg" href="https://coconala.com/users/3020986" target="_blank" rel="noopener">ココナラで依頼する</a>
+          <a class="btn btn--ghost btn--lg" href="https://coconala.com/users/3020986" target="_blank" rel="noopener">ココナラで依頼する</a>
         </div>
         <p class="contact__note">しつこい営業はいたしません。<br class="sp-only">ご相談だけでもお気軽にどうぞ。</p>
       </div>
+      <footer class="footer"><p>Shimapon Works</p><small>&copy; Shimapon Works</small></footer>
     </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p class="brand brand--footer">Shimapon Works</p>
-      <small>&copy; Shimapon Works</small>
     </div>
-  </footer>
-  <script src="js/main.js?v=20261012" defer></script>
+  </main>
+  <script src="js/top.js?v=20261217" defer></script>
 </body>
 </html>
